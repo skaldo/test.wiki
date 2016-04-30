@@ -1,5 +1,18 @@
-= The file structure
+= Quick facts:
+* We use https://www.typescriptlang.org/[TypeScript]
+* We use http://sass-lang.com/[SCSS] for styling
 
+= Environment setup
+. Install the https://nodejs.org/[Node.js], the LTS version is fine.
+. Install the Ionic CLI tools
+ npm install -g ionic@beta (on the Mac OSX use sudo)
+. Go to the CitizenApp directory
+. Install the NPM dependencies
+ npm install
+
+= The file structure
+The development-related files are in the app folder.
+The built application is in the www folder.
  .
  ├── app
  │   ├── app.ts
