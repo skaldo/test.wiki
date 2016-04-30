@@ -1,6 +1,6 @@
 = Quick facts:
- * We use https://www.typescriptlang.org/[TypeScript]
- * We use http://sass-lang.com/[SCSS] for styling
+. We use https://www.typescriptlang.org/[TypeScript]
+. We use http://sass-lang.com/[SCSS] for styling
 
 = Environment setup
 . Install the https://nodejs.org/[Node.js], the LTS version is fine.
