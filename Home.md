@@ -1,6 +1,6 @@
-= The file structure
+# # # # The file structure
 [source,python]
-----
+`
 .
 ├── app
 │   ├── app.ts
@@ -83,4 +83,4 @@
     │       └── tabs
     │           └── tabs.html
     └── index.html
-----
+`
