@@ -6,17 +6,17 @@
 
 == Environment setup
 
-. Install the https://nodejs.org/[Node.js], the LTS version is fine.
-. Install the Ionic CLI tools
+1. Install the https://nodejs.org/[Node.js], the LTS version is fine.
+2. Install the Ionic CLI tools
 ----
  npm install -g ionic@beta (on the Mac OSX use sudo)
 ----
-. Go to the CitizenApp directory
-. Install the NPM dependencies
+3. Go to the CitizenApp directory
+4. Install the NPM dependencies
 ----
  npm install
 ----
-. Start the integrated webserver
+5. Start the integrated webserver
 ----
 ionic serve
 ----
