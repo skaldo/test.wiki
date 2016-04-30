@@ -1,6 +1,7 @@
 * We use https://www.typescriptlang.org/[TypeScript]
 * We use http://sass-lang.com/[SCSS] for styling
 = Quick facts:
+==============
 * We use https://www.typescriptlang.org/[TypeScript]
 * We use http://sass-lang.com/[SCSS] for styling
 
