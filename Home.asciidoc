@@ -2,6 +2,7 @@
 
 * We use https://www.typescriptlang.org/[TypeScript]
 * We use http://sass-lang.com/[SCSS] for styling
+* The recommended IDE is https://code.visualstudio.com/[VS Code]
 
 == Environment setup
 
@@ -14,6 +15,10 @@
 . Install the NPM dependencies
 ----
  npm install
+----
+. Start the integrated webserver
+----
+ionic serve
 ----
 
 == The file structure
