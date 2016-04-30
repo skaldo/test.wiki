@@ -13,6 +13,7 @@
 = The file structure
 The development-related files are in the app folder.
 The built application is in the www folder.
+----
  .
  ├── app
  │   ├── app.ts
@@ -95,3 +96,4 @@ The built application is in the www folder.
      │       └── tabs
      │           └── tabs.html
      └── index.html
+----
